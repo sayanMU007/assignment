@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Local Legend - Support Local Businesses Near You</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">🏪 Local Legend</div>
+            <button class="nav-btn" onclick="alert('Login feature - Connect to backend')">Login / Sign Up</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Amazing Local Businesses Near You</h1>
+            <p>Connect with talented home chefs, artisans, and entrepreneurs in your neighborhood. Support local, buy with pride.</p>
+            <div class="location-search">
+                <input type="text" id="locationInput" placeholder="Enter your location (e.g., Gurgaon, Delhi)">
+                <button onclick="searchLocation()">Find Sellers</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-number">1,247</div>
+            <div class="stat-label">Active Sellers</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">12,450</div>
+            <div class="stat-label">Products Sold</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">4.8★</div>
+            <div class="stat-label">Average Rating</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">23</div>
+            <div class="stat-label">Cities</div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">How It Works</h2>
+        <div class="how-it-works">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Search Near You</h3>
+                <p>Enter your location and discover local sellers offering handmade products, home-cooked food, and unique services.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Chat Directly</h3>
+                <p>Connect with sellers through in-app messaging. Ask questions, discuss customizations, and build trust.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Buy & Support</h3>
+                <p>Meet locally or arrange delivery. Pay securely and leave reviews to help other buyers discover great sellers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Featured Products Near You</h2>
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be dynamically loaded -->
+        </div>
+    </section>
+
+    <section class="section testimonials">
+        <h2 class="section-title">What Our Community Says</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">P</div>
+                    <div>
+                        <div class="testimonial-name">Priya Sharma</div>
+                        <div class="testimonial-role">Home Chef, Mumbai</div>
+                    </div>
+                </div>
+                <div class="testimonial-text">
+                    "Local Legend helped me turn my passion for cooking into a thriving business. I've connected with over 50 regular customers in my neighborhood. No commissions, just genuine connections!"
+                </div>
+                <div class="stars">★★★★★</div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">R</div>
+                    <div>
+                        <div class="testimonial-name">Rahul Verma</div>
+                        <div class="testimonial-role">Buyer, Delhi</div>
+                    </div>
+                </div>
+                <div class="testimonial-text">
+                    "I found an amazing local baker who makes fresh bread every morning. The quality is incredible and I love supporting someone in my community. This app is a game-changer!"
+                </div>
+                <div class="stars">★★★★★</div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">M</div>
+                    <div>
+                        <div class="testimonial-name">Meera Patel</div>
+                        <div class="testimonial-role">Artisan, Bangalore</div>
+                    </div>
+                </div>
+                <div class="testimonial-text">
+                    "As a handicraft maker, I struggled to reach customers. Local Legend gave me visibility and pride. Now my handmade jewelry is appreciated by people who truly value craftsmanship."
+                </div>
+                <div class="stars">★★★★★</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Support Local Businesses?</h2>
+        <p style="font-size: 1.1rem; margin-top: 1rem; opacity: 0.95;">Join thousands of buyers and sellers building stronger communities</p>
+        <div class="cta-buttons">
+            <button class="cta-btn cta-btn-primary" onclick="alert('Download from Play Store / App Store')">Download App</button>
+            <button class="cta-btn cta-btn-secondary" onclick="alert('Redirect to Seller Registration')">Start Selling Today</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Local Legend. All rights reserved. | Privacy Policy | Terms of Service</p>
+        <p style="margin-top: 1rem;">📧 locallegendBharat@gmail.com | 📞 +919560695530</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
